@@ -41,14 +41,7 @@ Paste a Groq API key in the dashboard sidebar, or set `GROQ_API_KEY` in the envi
 | GET | `/api/transactions` | Raw simulated transactions |
 | POST | `/api/settings` | Update threshold, stream speed, Groq key |
 | POST | `/api/evaluate` | Sandbox custom transaction evaluation |
-| WS | `/ws/stream` | WebSocket stream (optional; dashboard uses REST polling) |
 
-## Tests
-
-```bash
-cd backend
-python -m pytest test_pipeline.py
-```
 
 ## Project Layout
 
